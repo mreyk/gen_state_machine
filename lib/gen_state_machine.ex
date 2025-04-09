@@ -551,7 +551,7 @@ defmodule GenStateMachine do
         :undefined
       end
 
-      unless Module.get_attribute(__MODULE__, :doc) do
+      if !Module.get_attribute(__MODULE__, :doc) do
         @doc """
         Returns a specification to start this module under a supervisor.
 
