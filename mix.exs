@@ -42,9 +42,9 @@ defmodule GenStateMachine.Mixfile do
 
   defp deps do
     [
-      {:ex_doc, "~> 0.37.3", only: :dev, runtime: false},
+      {:ex_doc, "~> 0.38.2", only: :dev, runtime: false},
       {:dialyxir, "~> 1.4.5", only: :dev, runtime: false},
-      {:earmark, github: "mreyk/earmark", branch: "fix_master", override: true},
+      {:earmark, github: "mreyk/earmark", ref: "347a514b1f0b4e16a7376efefd6628ea4521fec1", override: true},
       {:erlex, "~> 0.2.7", override: true}
     ]
   end
