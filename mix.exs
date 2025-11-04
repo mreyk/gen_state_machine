@@ -18,7 +18,7 @@ defmodule GenStateMachine.Mixfile do
     [
       app: :gen_state_machine,
       version: @version,
-      elixir: "~> 1.18.3",
+      elixir: "~> 1.19",
       build_embedded: Mix.env() == :prod,
       start_permanent: Mix.env() == :prod,
       deps: deps(),
@@ -42,9 +42,9 @@ defmodule GenStateMachine.Mixfile do
 
   defp deps do
     [
-      {:ex_doc, "~> 0.38.2", only: :dev, runtime: false},
-      {:dialyxir, "~> 1.4.5", only: :dev, runtime: false},
-      {:earmark, github: "mreyk/earmark", ref: "347a514b1f0b4e16a7376efefd6628ea4521fec1", override: true},
+      {:ex_doc, "~> 0.39.1", only: :dev, runtime: false},
+      {:dialyxir, "~> 1.4.6", only: :dev, runtime: false},
+      {:earmark, "~> 1.4.48", override: true},
       {:erlex, "~> 0.2.7", override: true}
     ]
   end
